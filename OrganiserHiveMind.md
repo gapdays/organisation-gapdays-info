@@ -2,7 +2,7 @@
 
 This is a living document, we encourage each organiser to put in thoughts on what went well and what did not (and how suggestions on how to fix it) so that the following organisers can take it into account.
 
-## Issues with newer members to GAP not feeling like they can approach "senior" members of GAP: 
+### Issues with newer members to GAP not feeling like they can approach "senior" members of GAP: 
 
 Consider running a mentoring scheme, matching "experienced" developers (experienced based on their work in GAP not age or standing in their career).
 
