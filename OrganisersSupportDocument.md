@@ -66,7 +66,9 @@ This in particular applies to GAP Days which have many talks and a lot of introd
 
 
 ## Local Organisation
-The community is good enough that they self-organise lunches and dinners through Slack.
+The community is usually good enough that they self-organise lunches and dinners through Slack.
+
+However, it is a good idea to keep an eye out on this in case e.g. new participants who do not yet know people might be too shy to join in?
 
 
 ## Questions?
