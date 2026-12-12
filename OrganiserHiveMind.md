@@ -4,7 +4,7 @@ This is a living document, we encourage each organiser to put in thoughts on wha
 
 ### Issues with newer members to GAP not feeling like they can approach "senior" members of GAP: 
 
-Consider running a mentoring scheme, matching "experienced" developers (experienced based on their work in GAP not age or standing in their career).
+- Consider running a mentoring scheme, matching "experienced" developers (experienced based on their work in GAP not age or standing in their career).
 
 ### Issues with cliques of people from same institutions not mingling: 
 - Consider a seating allocation. This can be matched based on what people write in the Registration form as to what they are planning on doing during the GAP Days, or what their experience is.
