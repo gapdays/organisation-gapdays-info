@@ -5,7 +5,6 @@ This document is here for the GAP Days organisers to get some ideas and help to 
 ## Funding?
 GAP Days does not require funding. 
 Being able to support participants is a plus but not expected.
-The community is good enough that they self-organise lunches and dinners through Slack.
 
 
 ## Theme?
@@ -43,9 +42,11 @@ The usual registration form stuff goes:
 - Full Name
 - Affiliation
 - E-mail
+
 Optional questions:
 - Dietary Requirements (if you are organising food for participants)
 - Funding request (how much, for what (ideally itemised) and why they should be funded)
+
 Then more GAP Days specific things
 - What are you planning on doing at these GAP Days?
 - How would you characterise your GAP/coding experience?
@@ -60,6 +61,10 @@ If possible try and find a room where a "round table" setup with break-off space
 
 ### For larger numbers of participants:
 This in particular applies to GAP Days which have many talks and a lot of introductory talks (or interactive how to do things in GAP sessions) then a lecture room setup might be better suited, but allow for break out rooms near by for some participants to be able to work alongside the introductory sessions.
+
+
+## Local Organisation
+The community is good enough that they self-organise lunches and dinners through Slack.
 
 
 ## Questions?
