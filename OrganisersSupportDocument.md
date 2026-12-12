@@ -19,11 +19,13 @@ You can always ask in Slack for suggestions if you are stuck for ideas.
 - **Matrix groups, Matrix objects:** ?
 - **Let's all try and solve XY problem/algorithm:** Get everyone in smaller groups to work on the same problem using different approaches. Almost a hackathon style setup (but not a competition, or maybe a competition if you want)
 - ???
-- **Hardcode GAP Days:** A week for core and package developers to move GAP forward with few talks, a lot of coding and reviewing. This would be a week with very little talks, more time for "quiet" coding and asking each other for help on ones own work.
+- **Hardcore GAP Days:** A week for core and package developers to move GAP forward with few talks, a lot of coding and reviewing. This would be a week with very little talks, more time for "quiet" coding and asking each other for help on ones own work.
 
 
 ## Website?
-Get access to [https://github.com/gapdays](https://github.com/gapdays) (talk to Max) fork a new repo from the most recent repository in there (e.g. [https://github.com/gapdays/gapdays2026-fall](https://github.com/gapdays/gapdays2026-fall)) and rename it to your version (please keep the naming convention) and push to the organisation.
+
+Talk to Max and give him your GitHub usernames, and you'll get access to a repository similar to [https://github.com/gapdays/gapdays2026-fall](https://github.com/gapdays/gapdays2026-fall)).
+There is a README in there which explains things, but also feel free to ask questions!
 
 
 ## Programme?
